@@ -1,19 +1,19 @@
 {
     "status": "scraped_and_ready",
-    "updated": "2026-12-14 16:34:52",
+    "updated": "2026-12-15 13:33:23",
     "data": {
         "source_status": "success",
         "celestial_data": {
-            "sunrise": "2026-12-13T22:54:16+00:00",
-            "sunset": "2026-12-14T09:41:20+00:00",
-            "solar_noon": "2026-12-14T04:17:48+00:00",
-            "day_length": 38824,
-            "civil_twilight_begin": "2026-12-13T22:29:58+00:00",
-            "civil_twilight_end": "2026-12-14T10:05:38+00:00",
-            "nautical_twilight_begin": "2026-12-13T22:02:05+00:00",
-            "nautical_twilight_end": "2026-12-14T10:33:31+00:00",
-            "astronomical_twilight_begin": "2026-12-13T21:34:35+00:00",
-            "astronomical_twilight_end": "2026-12-14T11:01:01+00:00"
+            "sunrise": "2026-12-14T22:54:52+00:00",
+            "sunset": "2026-12-15T09:41:42+00:00",
+            "solar_noon": "2026-12-15T04:18:17+00:00",
+            "day_length": 38810,
+            "civil_twilight_begin": "2026-12-14T22:30:33+00:00",
+            "civil_twilight_end": "2026-12-15T10:06:01+00:00",
+            "nautical_twilight_begin": "2026-12-14T22:02:39+00:00",
+            "nautical_twilight_end": "2026-12-15T10:33:55+00:00",
+            "astronomical_twilight_begin": "2026-12-14T21:35:08+00:00",
+            "astronomical_twilight_end": "2026-12-15T11:01:25+00:00"
         }
     }
 }
